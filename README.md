@@ -4,7 +4,7 @@
 
 **Ferramentas práticas para negócios, vida pessoal e aprendizagem**
 
-Finanças, planejamento, leituras e tendências — com fontes, premissas e limites visíveis.
+Finanças, planejamento, leituras e tendências, com fontes, premissas e limites visíveis.
 
 [![Codex](https://img.shields.io/badge/Codex-plugin-2563eb?style=for-the-badge)](#instalação)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-0f766e?style=for-the-badge)](#instalação)
