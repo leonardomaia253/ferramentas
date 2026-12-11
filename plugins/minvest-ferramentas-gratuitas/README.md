@@ -1,6 +1,6 @@
 # MInvest Ferramentas Gratuitas
 
-Versão 1.8.83: rótulos e perguntas gerados para o MCP evitam repetir a unidade, facilitando a leitura pelos agentes.
+Versão do plugin 1.8.84: rótulos e perguntas gerados para o MCP evitam repetir a unidade, facilitando a leitura pelos agentes.
 
 Serviço MCP público para agentes compatíveis, com pacotes de plugin para Codex e Claude Code. Oferece oito calculadoras financeiras, comparação de 2 a 4 cenários e pesquisa inicial de mercado na web com fontes citadas, sem login e sem acesso a dados de uma conta MInvest.
 
@@ -100,3 +100,8 @@ Para gerar os pacotes ZIP de release para os portais, execute `npm run plugins:s
 ## Limites
 
 As ferramentas não substituem análise financeira profissional, não verificam os dados informados e não devem ser apresentadas como laudo, garantia de retorno ou recomendação de investimento. O valuation exige receita para produzir uma faixa; sem ela, o resultado informa que não há base suficiente.
+
+
+## Skills pessoais e de descoberta
+
+O plugin inclui fluxos guiados de planejamento pessoal, recomendações de livros com títulos conferidos e um radar de tendências com fontes atuais. Eles rodam no agente do cliente e não adicionam endpoints ou armazenamento ao servidor MCP. Pesquisa externa deve usar termos genéricos; `pesquisar_mercado` exige consentimento explícito antes de enviar os campos à OpenAI.

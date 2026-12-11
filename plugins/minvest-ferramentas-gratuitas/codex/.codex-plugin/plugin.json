@@ -1,6 +1,6 @@
 {
   "name": "minvest-ferramentas-gratuitas",
-  "version": "1.8.83",
+  "version": "1.8.84",
   "description": "Calculadoras gratuitas, cenários comparativos e pesquisa web de mercado com fontes citadas para agentes.",
   "author": {
     "name": "MInvest",
@@ -18,7 +18,10 @@
       "Calcular métricas financeiras",
       "Comparar cenários de negócio",
       "Organizar preparação para investimento",
-      "Pesquisar mercados com fontes web citadas após consentimento"
+      "Pesquisar mercados com fontes web citadas após consentimento",
+      "Planejar objetivos pessoais",
+      "Recomendar livros com dados bibliográficos verificados",
+      "Analisar tendências com fontes atuais"
     ],
     "websiteURL": "https://minvestcompany.com.br/ferramentas",
     "supportURL": "https://minvestcompany.com.br/contact",
@@ -28,7 +31,10 @@
       "Calcule meu ponto de equilíbrio com estas premissas.",
       "Estime o capital de giro necessário para minha operação.",
       "Compare o retorno e payback deste plano de expansão.",
-      "Pesquise o mercado de software de gestão para clínicas no Brasil, separando fatos e hipóteses."
+      "Pesquise o mercado de software de gestão para clínicas no Brasil, separando fatos e hipóteses.",
+      "Ajude-me a montar um plano pessoal para aprender um tema novo.",
+      "Recomende livros para este objetivo e confirme título e autoria.",
+      "Analise tendências de tecnologia para os próximos dois anos com fontes e incertezas."
     ],
     "brandColor": "#102820",
     "composerIcon": "./assets-minvest-icon.png",
