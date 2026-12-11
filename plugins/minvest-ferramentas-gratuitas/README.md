@@ -1,6 +1,6 @@
 # MInvest Ferramentas Gratuitas
 
-Versão do plugin 1.8.84: rótulos e perguntas gerados para o MCP evitam repetir a unidade, facilitando a leitura pelos agentes.
+Versão do plugin: 1.8.84. Esta versão adiciona skills guiadas para planejamento pessoal, recomendações de livros e análise de tendências.
 
 Serviço MCP público para agentes compatíveis, com pacotes de plugin para Codex e Claude Code. Oferece oito calculadoras financeiras, comparação de 2 a 4 cenários e pesquisa inicial de mercado na web com fontes citadas, sem login e sem acesso a dados de uma conta MInvest.
 
